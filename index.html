@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AMR NEXUS | Design Revolutionist Group</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    background:#050505;
+    color:white;
+    overflow-x:hidden;
+    position:relative;
+}
+
+/* Glowing Brand Lights */
+
+body::before{
+    content:"";
+    position:fixed;
+    width:350px;
+    height:350px;
+    background:#00b7ff;
+    border-radius:50%;
+    filter:blur(150px);
+    top:-100px;
+    left:-100px;
+    opacity:.45;
+    z-index:-1;
+}
+
+body::after{
+    content:"";
+    position:fixed;
+    width:350px;
+    height:350px;
+    background:#d4af37;
+    border-radius:50%;
+    filter:blur(150px);
+    bottom:-120px;
+    right:-120px;
+    opacity:.35;
+    z-index:-1;
+}
+
+.green-glow{
+    position:fixed;
+    width:300px;
+    height:300px;
+    background:#4dff88;
+    border-radius:50%;
+    filter:blur(150px);
+    top:40%;
+    right:5%;
+    opacity:.25;
+    z-index:-1;
+}
+
+.container{
+    max-width:1000px;
+    margin:auto;
+    padding:60px 20px;
+}
+
+.hero{
+    text-align:center;
+    margin-bottom:60px;
+}
+
+.hero h1{
+    font-size:3.5rem;
+    font-weight:700;
+    margin-bottom:10px;
+}
+
+.hero span{
+    color:#00c8ff;
+}
+
+.subtitle{
+    color:#cccccc;
+    font-size:1.1rem;
+}
+
+.tagline{
+    margin-top:15px;
+    color:#aaaaaa;
+    font-style:italic;
+}
+
+.contact{
+    display:flex;
+    justify-content:center;
+    gap:15px;
+    flex-wrap:wrap;
+    margin-top:30px;
+}
+
+.contact a{
+    text-decoration:none;
+    color:white;
+    padding:12px 24px;
+    border-radius:14px;
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(12px);
+    border:1px solid rgba(255,255,255,.15);
+    transition:.3s;
+}
+
+.contact a:hover{
+    transform:translateY(-3px);
+}
+
+.section-title{
+    text-align:center;
+    font-size:2rem;
+    margin-bottom:30px;
+}
+
+.brands{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(18px);
+    border:1px solid rgba(255,255,255,.15);
+    border-radius:25px;
+    padding:30px;
+    text-align:center;
+    transition:.4s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card h3{
+    margin-bottom:10px;
+    font-size:1.4rem;
+}
+
+.card p{
+    color:#d0d0d0;
+    margin-bottom:20px;
+}
+
+.card a{
+    display:inline-block;
+    text-decoration:none;
+    color:white;
+    padding:12px 20px;
+    border-radius:12px;
+    font-weight:600;
+}
+
+.blue{
+    background:#00b7ff;
+    color:black !important;
+}
+
+.green{
+    background:#4dff88;
+    color:black !important;
+}
+
+.gold{
+    background:#d4af37;
+    color:black !important;
+}
+
+.footer{
+    text-align:center;
+    margin-top:50px;
+    color:#aaaaaa;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="green-glow"></div>
+
+<div class="container">
+
+    <div class="hero">
+
+        <h1>AMR <span>NEXUS</span></h1>
+
+        <p class="subtitle">
+            By Aamir Abdulsamad
+
+<p class="subtitle">
+            Founder & Creative Director
+        </p>
+
+        <p class="tagline">
+            Three Brands • One Creative Vision
+        </p>
+
+        <div class="contact">
+
+            <a href="https://wa.me/255694820810">
+                WhatsApp
+            </a>
+
+            <a href="mailto:aamirabdul201208@gmail.com">
+                Email
+            </a>
+
+        </div>
+
+    </div>
+
+    <h2 class="section-title">Our Brands</h2>
+
+    <div class="brands">
+
+        <div class="card">
+            <h3>🔷 Design Revolutionist</h3>
+            <p>All Types of Design Works</p>
+
+            <a class="blue"
+               href="https://instagram.com/design_revolutionist"
+               target="_blank">
+                Visit Instagram
+            </a>
+        </div>
+
+        <div class="card">
+            <h3>👕 TXT2TEE</h3>
+            <p>Custom Apparel & Printing</p>
+
+            <a class="green"
+               href="https://instagram.com/txt2tee"
+               target="_blank">
+                Visit Instagram
+            </a>
+        </div>
+
+        <div class="card">
+            <h3>👑 The Royal Aesthelier</h3>
+            <p>Frames & Aesthetic Design Works</p>
+
+            <a class="gold"
+               href="https://instagram.com/theroyalaesthelier"
+               target="_blank">
+                Visit Instagram
+            </a>
+        </div>
+
+    </div>
+
+    <div class="footer">
+        <p>📍 Arusha, Tanzania</p>
+        <p>© Design Revolutionist Group</p>
+    </div>
+
+</div>
+
+</body>
+</html>
